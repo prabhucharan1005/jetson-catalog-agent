@@ -1,0 +1,14 @@
+# Exclude source PDF datasheets
+datasheets/*.pdf
+
+# Python virtual environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+~$*.xlsx
